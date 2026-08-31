@@ -1,0 +1,3 @@
+# O document root da aplicacao deve apontar para a pasta "public/".
+# Este arquivo bloqueia acesso caso alguem aponte o servidor para a raiz do repositorio por engano.
+Require all denied
