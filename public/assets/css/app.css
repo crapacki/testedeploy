@@ -1,0 +1,37 @@
+body {
+  font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid rgb(226 232 240);
+  border-radius: 1rem;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+.kanban-column {
+  min-height: 200px;
+}
+
+.kanban-card {
+  cursor: grab;
+}
+
+.kanban-card.dragging {
+  opacity: 0.4;
+}
+
+.kanban-column.drag-over {
+  background-color: rgb(238 242 255);
+  border-color: rgb(129 140 248);
+}
+
+::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: rgb(203 213 225);
+  border-radius: 9999px;
+}
